@@ -1,0 +1,7 @@
+* [Home](Home)
+* [Installation](Installation)
+* [Using XOS](Using-XOS)
+* [Personalization](Personalization)
+* [Build and release](Build-and-release)
+* [Architecture](Architecture)
+* [Troubleshooting](Troubleshooting)
